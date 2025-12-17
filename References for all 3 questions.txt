@@ -1,0 +1,4 @@
+References for all 3 questions
+1. Lecture 10, 11, 12 slides
+2. ChatGpt for code debug
+
